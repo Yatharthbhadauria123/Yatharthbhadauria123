@@ -1,65 +1,85 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm yatharth bhadauria</h1>
 
-
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
-
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=yatharthbhadauria123&theme=github-dark&mode=dark" alt="yatharthbhadauria123's GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=yatharthbhadauria123&theme=nightowl&hide_border=true&cache_seconds=86400" alt="yatharthbhadauria123's GitHub Streak" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=yatharthbhadauria123&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=yatharthbhadauria123&theme=github-dark&mode=dark" alt="yatharth bhadauria's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=yatharthbhadauria123&theme=github-dark&mode=dark" alt="yatharthbhadauria123's Activity Graph" />
-</p>
-
-
-
-
-## 🛠️ Languages & Tools
-
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
-
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=yatharthbhadauria123&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=yatharthbhadauria123&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=yatharthbhadauria123&theme=github-dark&mode=dark" />
-</picture>
-
-
+<!--
+  GitHub Profile README
+  Repository name: yatharthbhadauria123
+-->
 
 <div align="center">
-  <!---->
+
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=190&color=0:07111f,50:102a43,100:164e63&text=YATHARTH%20BHADAURIA&fontColor=eaf6ff&fontSize=42&fontAlignY=48&desc=FULL-STACK%20WEB%20DEVELOPER&descAlignY=70&descSize=14" width="100%" alt="Yatharth Bhadauria profile banner" />
+
+  <br />
+
+  <a href="https://github.com/yatharthbhadauria123">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=900&color=67D5E8&center=true&vCenter=true&width=650&lines=Building+useful+things+for+the+web.;Turning+ideas+into+working+products.;Learning%2C+building%2C+and+shipping+every+day." />
+  </a>
+
+  <p>
+    <a href="https://github.com/yatharthbhadauria123?tab=repositories"><img src="https://img.shields.io/badge/Explore-Projects-102a43?style=for-the-badge&logo=github&logoColor=white" /></a>
+    <a href="https://yatharth-shadow-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Visit-Portfolio-0e7490?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  </p>
+
 </div>
 
-<p align="center"><sub>yatharth bhadauria · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+---
+
+## `01` — About me
+
+I'm **Yatharth**, a developer interested in building clean, responsive, and useful digital products. I enjoy working across the frontend and backend, experimenting with new tools, and turning ideas into real projects.
+
+- **Role:** Full-Stack Web Developer
+- **Focus:** Web applications, UI/UX, and product development
+- **Currently learning:** Better architecture, backend systems, and modern web technologies
+- **Portfolio:** [Visit Portfolio](https://yatharth-shadow-portfolio.vercel.app/)
+- **GitHub:** [@yatharthbhadauria123](https://github.com/yatharthbhadauria123)
+
+## `02` — Tech stack
+
+<div align="center">
+
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,threejs,gsap,python,supabase,git,github,vscode&perline=6" />
+
+</div>
+
+## `03` — Selected projects
+
+| Project | Description |
+|:--|:--|
+| **DAYMARK** | A news and publishing platform built with React and Supabase. |
+| **ZENORA** | An NFC product storefront for review and social-profile cards. |
+| **ROTVERSE** | A social platform concept focused on profiles, communities, and messaging. |
+| **ClipForge AI** | An AI-assisted video clipping project for short-form content. |
+
+*Explore my repositories for the latest project updates.*
+
+## `04` — GitHub activity
+
+<div align="center">
+
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yatharthbhadauria123&show_icons=true&hide_border=true&bg_color=07111f&title_color=67d5e8&text_color=d7e7f2&icon_color=67d5e8&rank_icon=github" />
+
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yatharthbhadauria123&layout=compact&hide_border=true&bg_color=07111f&title_color=67d5e8&text_color=d7e7f2" />
+
+  <br />
+
+  <img width="80%" src="https://streak-stats.demolab.com?user=yatharthbhadauria123&hide_border=true&background=07111f&ring=67d5e8&fire=67d5e8&currStreakLabel=67d5e8&sideLabels=d7e7f2&dates=8ba3b5&currStreakNum=eaf6ff&sideNums=eaf6ff" />
+
+</div>
+
+## `05` — Let's connect
+
+<div align="center">
+
+  <a href="https://github.com/yatharthbhadauria123"><img src="https://img.shields.io/badge/GitHub-yatharthbhadauria123-172b3a?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+  <a href="https://yatharth-shadow-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0e7490?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+
+  <br /><br />
+
+  <sub>Thanks for stopping by. Feel free to explore my repositories.</sub>
+
+  <br />
+
+  <img src="https://komarev.com/ghpvc/?username=yatharthbhadauria123&style=flat-square&color=0e7490&label=PROFILE+VIEWS" />
+
+</div>
